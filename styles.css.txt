@@ -1,0 +1,113 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: #f7f9fc;
+color: #333;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 40px;
+background: white;
+box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+header h1 {
+margin: 0;
+}
+
+nav a {
+margin-left: 20px;
+text-decoration: none;
+color: #333;
+font-weight: 500;
+}
+
+.btn {
+padding: 8px 16px;
+background: #4f46e5;
+color: white;
+border-radius: 6px;
+}
+
+.hero {
+text-align: center;
+padding: 100px 20px;
+}
+
+.hero h2 {
+font-size: 36px;
+margin-bottom: 20px;
+}
+
+.cta {
+display: inline-block;
+margin-top: 20px;
+padding: 14px 28px;
+background: #4f46e5;
+color: white;
+border-radius: 6px;
+text-decoration: none;
+font-weight: bold;
+}
+
+.features {
+display: flex;
+justify-content: center;
+gap: 40px;
+padding: 60px 20px;
+text-align: center;
+}
+
+.pricing {
+text-align: center;
+padding: 60px 20px;
+}
+
+.card {
+display: inline-block;
+background: white;
+padding: 30px;
+margin: 20px;
+border-radius: 12px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+width: 250px;
+}
+
+.price {
+font-size: 22px;
+font-weight: bold;
+}
+
+.card ul {
+list-style: none;
+padding: 0;
+}
+
+.card li {
+margin: 10px 0;
+}
+
+.card button {
+margin-top: 15px;
+padding: 10px 20px;
+background: #4f46e5;
+color: white;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+}
+
+.dashboard {
+padding: 40px;
+}
+
+.upload-box, .report-status {
+background: white;
+padding: 30px;
+margin-bottom: 20px;
+border-radius: 12px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
